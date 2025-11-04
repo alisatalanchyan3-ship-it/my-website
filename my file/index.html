@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="webfonts/all.css">
+</head>
+<body>
+     
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1>Իմ կայք 🌐</h1>
+
+      <section id="time-section" class="time-section">
+  <h2>⏰ Ժամը հիմա է</h2>
+  <div id="clock">00:00:00</div>
+</section>
+
+      <nav class="main-nav">
+        <a href="#">Գլխավոր</a>
+        <a href="#">Մեր մասին</a>
+        <a href="#">Կապ</a>
+        <section id="calendar" class="calendar-section">
+  <h2>📅 Օրացույց</h2>
+  <div id="calendar-container"></div>
+</section>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Բարի գալուստ իմ կայք</h2>
+      <p>Սա պարզ, բայց ժամանակակից կայք է, որը ստեղծվել է HTML, CSS և JavaScript-ով։</p>
+      <button id="clickMe">Սեղմիր ինձ 😊</button>
+    </section>
+  </main>
+  <section class="contact">
+  <h2>Կապ մեզ հետ</h2>
+  <form id="contactForm">
+    <label for="name">Անուն</label>
+    <input type="text" id="name" name="name" placeholder="Գրիր քո անունը" required>
+
+    <label for="email">Էլ․ փոստ</label>
+    <input type="email" id="email" name="email" placeholder="Գրիր քո էլ․ հասցեն" required>
+
+    <label for="message">Հաղորդագրություն</label>
+    <textarea id="message" name="message" placeholder="Գրիր հաղորդագրություն..." required></textarea>
+
+    <button type="submit">Ուղարկել 📩</button>
+  </form>
+
+  <p id="formStatus"></p>
+</section>
+
+
+  
+  <section id="progress-section" class="progress-section">
+  <h2>📊 Իմ առաջընթացը</h2>
+  <div class="progress-bar">
+    <div id="progress-fill"></div>
+  </div>
+  <button id="increase-btn">Ավելացնել +10%</button>
+</section>
+  <footer class="site-footer">
+    <p>© 2025 Իմ կայք | Բոլոր իրավունքները պաշտպանված են։</p>
+  </footer>
+
+ 
+    <script src="script.js"></script>
+</body>
+</html>
